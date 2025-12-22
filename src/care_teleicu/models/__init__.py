@@ -1,1 +1,1 @@
-
+from .hub_spoke import * # noqa
