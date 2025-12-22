@@ -10,7 +10,7 @@ To develop the plug in local environment along with care, follow the steps below
 
 ```bash
 cd care
-git clone git@github.com:ohcnetwork/care_teleicu.git
+git clone git@github.com:10bedicu/care_teleicu.git
 ```
 
 2. Add the plugin config in plug_config.py
@@ -60,8 +60,8 @@ To install care care_teleicu, you can add the plugin config in [care/plug_config
 
 care_teleicu_plug = Plug(
     name=care_teleicu,
-    package_name="git+https://github.com/ohcnetwork/care_teleicu.git",
-    version="@master",
+    package_name="git+https://github.com/10bedicu/care_teleicu.git",
+    version="@main",
     configs={},
 )
 plugs = [care_teleicu_plug]
