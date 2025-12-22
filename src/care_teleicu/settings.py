@@ -98,11 +98,9 @@ class PluginSettings:  # pragma: no cover
 
 
 REQUIRED_SETTINGS = {
-    "CARE_TELEICU_CONFIG",
 }
 
 DEFAULTS = {
-    "CARE_TELEICU_OPTIONAL_CONFIG": "test",
 }
 
 plugin_settings = PluginSettings(

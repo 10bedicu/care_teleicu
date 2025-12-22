@@ -19,7 +19,7 @@ git clone git@github.com:ohcnetwork/care_teleicu.git
 ...
 
 care_teleicu_plugin = Plug(
-    name=care_teleicu, # name of the django app in the plugin
+    name="care_teleicu", # name of the django app in the plugin
     package_name="/app/care_teleicu", # this has to be /app/ + plugin folder name
     version="", # keep it empty for local development
     configs={}, # plugin configurations if any

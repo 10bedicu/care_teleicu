@@ -9,4 +9,4 @@ class CareTeleicuConfig(AppConfig):
     verbose_name = _("Care teleicu")
 
     def ready(self):
-        import care_teleicu.signals  # noqa F401
+        pass
